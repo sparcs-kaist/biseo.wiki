@@ -1,4 +1,4 @@
-# `@biseo/rpc` documentation
+### `@biseo/rpc` documentation
 
 - [[Overview]]
 - Guides & Concepts
