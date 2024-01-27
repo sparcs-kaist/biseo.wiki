@@ -6,7 +6,7 @@
   - [[스키마 정의하기]]
   - [[전체 스키마 매핑하기]]
 - Server Usage
-  - [[`mutation` 핸들러 구현하기]]
+  - [`mutation` 핸들러 구현하기](https://github.com/sparcs-kaist/biseo/wiki/%60mutation%60-%ED%95%B8%EB%93%A4%EB%9F%AC-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
   - [[`subscription` 이벤트 브로드캐스트하기]]
   - [[에러 핸들링]]
 - Client Usage
