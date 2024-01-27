@@ -1,14 +1,14 @@
 ### `@biseo/rpc` documentation
 ***
 - [[Overview]]
-- [[Concepts]]
+- [[컨셉]]
 - Schema Usage
-  - [[Defining a Schema]]
-  - [[Mapping Schemas]]
+  - [[스키마 정의하기]]
+  - [[전체 스키마 매핑하기]]
 - Server Usage
-  - [[Implementing a Mutation Handler]]
-  - [[Broadcasting Subscriptions]]
-  - [[Handling Errors]]
+  - [[`mutation` 핸들러 구현하기]]
+  - [[`subscription` 이벤트 브로드캐스트하기]]
+  - [[에러 핸들링]]
 - Client Usage
   - [[Creating a Client Instance]]
   - [[Using Hooks]]
