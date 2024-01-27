@@ -12,7 +12,7 @@
 - Client Usage
   - [[Creating a Client Instance]]
   - [[Using Hooks]]
-  - [[Data Filtering]]
+  - [[Data Filtering using Selectors]]
 - Guides & Concepts
   - [[Mutations]]
   - [[Subscriptions]]
